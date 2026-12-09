@@ -8,8 +8,11 @@
 <url><loc>https://moszole.github.io/zlotak/cs/biedronka/4/</loc></url>
 <url><loc>https://moszole.github.io/zlotak/cs/biedronka/5/</loc></url>
 <url><loc>https://moszole.github.io/zlotak/cs/biedronka/6/</loc></url>
+<url><loc>https://moszole.github.io/zlotak/cs/biedronka/7/</loc></url>
 <url><loc>https://moszole.github.io/zlotak/cs/dino/</loc></url>
 <url><loc>https://moszole.github.io/zlotak/cs/dino/2/</loc></url>
+<url><loc>https://moszole.github.io/zlotak/cs/dino/3/</loc></url>
+<url><loc>https://moszole.github.io/zlotak/cs/dino/4/</loc></url>
 <url><loc>https://moszole.github.io/zlotak/cs/kalendar/</loc></url>
 <url><loc>https://moszole.github.io/zlotak/cs/karty/</loc></url>
 <url><loc>https://moszole.github.io/zlotak/cs/kategorie/</loc></url>
@@ -31,6 +34,7 @@
 <url><loc>https://moszole.github.io/zlotak/cs/kategorie/nabial/2/</loc></url>
 <url><loc>https://moszole.github.io/zlotak/cs/kategorie/napoje/</loc></url>
 <url><loc>https://moszole.github.io/zlotak/cs/kategorie/napoje/2/</loc></url>
+<url><loc>https://moszole.github.io/zlotak/cs/kategorie/napoje/3/</loc></url>
 <url><loc>https://moszole.github.io/zlotak/cs/kategorie/odziez/</loc></url>
 <url><loc>https://moszole.github.io/zlotak/cs/kategorie/ostatni/</loc></url>
 <url><loc>https://moszole.github.io/zlotak/cs/kategorie/owoce/</loc></url>
@@ -339,12 +343,16 @@
 <url><loc>https://moszole.github.io/zlotak/cs/podminky/</loc></url>
 <url><loc>https://moszole.github.io/zlotak/cs/prakticke-informace/</loc></url>
 <url><loc>https://moszole.github.io/zlotak/cs/skupiny/</loc></url>
+<url><loc>https://moszole.github.io/zlotak/cs/skupiny/baterie/</loc></url>
+<url><loc>https://moszole.github.io/zlotak/cs/skupiny/cebula/</loc></url>
 <url><loc>https://moszole.github.io/zlotak/cs/skupiny/chleb/</loc></url>
+<url><loc>https://moszole.github.io/zlotak/cs/skupiny/cukier/</loc></url>
 <url><loc>https://moszole.github.io/zlotak/cs/skupiny/czekolada/</loc></url>
 <url><loc>https://moszole.github.io/zlotak/cs/skupiny/gruszki/</loc></url>
 <url><loc>https://moszole.github.io/zlotak/cs/skupiny/herbata/</loc></url>
 <url><loc>https://moszole.github.io/zlotak/cs/skupiny/jajka/</loc></url>
 <url><loc>https://moszole.github.io/zlotak/cs/skupiny/jogurt/</loc></url>
+<url><loc>https://moszole.github.io/zlotak/cs/skupiny/kapusta/</loc></url>
 <url><loc>https://moszole.github.io/zlotak/cs/skupiny/kawa/</loc></url>
 <url><loc>https://moszole.github.io/zlotak/cs/skupiny/kielbasa/</loc></url>
 <url><loc>https://moszole.github.io/zlotak/cs/skupiny/kurczak/</loc></url>
@@ -355,9 +363,9 @@
 <url><loc>https://moszole.github.io/zlotak/cs/skupiny/mieso-mielone/</loc></url>
 <url><loc>https://moszole.github.io/zlotak/cs/skupiny/mleko/</loc></url>
 <url><loc>https://moszole.github.io/zlotak/cs/skupiny/napoje-gazowane/</loc></url>
+<url><loc>https://moszole.github.io/zlotak/cs/skupiny/ogorki/</loc></url>
 <url><loc>https://moszole.github.io/zlotak/cs/skupiny/olej/</loc></url>
 <url><loc>https://moszole.github.io/zlotak/cs/skupiny/papryka/</loc></url>
-<url><loc>https://moszole.github.io/zlotak/cs/skupiny/pieluchy/</loc></url>
 <url><loc>https://moszole.github.io/zlotak/cs/skupiny/piwo/</loc></url>
 <url><loc>https://moszole.github.io/zlotak/cs/skupiny/pomarancze/</loc></url>
 <url><loc>https://moszole.github.io/zlotak/cs/skupiny/pomidory/</loc></url>
