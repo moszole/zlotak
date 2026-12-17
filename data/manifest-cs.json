@@ -4,10 +4,10 @@
     "min_supported_version_code": 1,
     "store_url": "https://play.google.com/store/apps/details?id=io.github.toszo.zlotak"
   },
-  "catalog_url": "catalog-cs-2026-12-16-204c40e4.json.gz",
-  "checksum": "6c93d27779943581fd302b89bc2592574fcb7a449a179b6c2e863a9657ede1f2",
+  "catalog_url": "catalog-cs-2026-12-17-3944de04.json.gz",
+  "checksum": "3f323cb220655689362bce98d37d807b25cc8daa2ea1b49937649643199ec137",
   "edition": "cs",
-  "generated_at": "2026-12-16T00:47:16Z",
-  "latest_version": "2026-12-16-204c40e4",
+  "generated_at": "2026-12-17T11:18:31Z",
+  "latest_version": "2026-12-17-3944de04",
   "schema_version": 3
 }
